@@ -1,0 +1,6 @@
+{
+  "name": "CineVerse",
+  "description": "Premium cinematic online movies, series and streaming experience website with immersive UI and high-fidelity simulated playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
