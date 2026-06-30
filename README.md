@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Cineverse
 
-# Run and deploy your AI Studio app
+An immersive, dark-themed streaming web application for exploring trending movies, series, trailers, and personal watchlists.
 
-This contains everything you need to run your app locally.
+Features
+* Trending Spotlight: Dynamic hero section highlighting blockbuster titles.
+* Continue Watching: Personalized carousel tracking your viewing progress.
+* Smart Categorization: Easily filter content by Movies, Series, Genres, and Custom Lists.
+* AI-Powered Recommendations: Driven by the Gemini API to suggest your next favorite film.
 
-View your app in AI Studio: https://ai.studio/apps/ca1a6559-8dd2-4262-a934-1c9a828023ea
+---
 
-## Run Locally
-
-**Prerequisites:**  Node.js
+Run Locally
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository and navigate into the folder:
+   ```bash
+   cd cineverse
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```

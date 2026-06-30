@@ -59,7 +59,7 @@ export default function HeroBanner({ movie, onPlayTrailer }: HeroBannerProps) {
         </div>
 
         {/* Cinematic Title design */}
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tighter leading-none mb-4 uppercase drop-shadow-2xl">
+        <h1 className="text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white tracking-tighter leading-none mb-4 uppercase drop-shadow-2xl line-clamp-2">
           {movie.title}
         </h1>
 

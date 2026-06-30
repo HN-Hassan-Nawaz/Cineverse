@@ -97,8 +97,8 @@ export default function Navbar({ currentPath, onSearchQueryChange }: NavbarProps
       <nav
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isScrolled || isMobileMenuOpen
-            ? "bg-[#050505]/95 backdrop-blur-md border-b border-white/5 shadow-xl py-3"
-            : "bg-gradient-to-b from-black/90 to-transparent py-6"
+            ? "bg-[#050505]/95 backdrop-blur-md border-b border-white/5 shadow-xl py-5"
+            : "bg-gradient-to-b from-black/90 to-transparent py-8"
         }`}
         id="navbar-cineverse"
       >
@@ -106,9 +106,11 @@ export default function Navbar({ currentPath, onSearchQueryChange }: NavbarProps
           <div className="flex items-center gap-8 md:gap-10">
             {/* CineVerse cinematic brand logo */}
             <a href="#home" className="flex items-center focus:outline-none group">
-              <span className="text-[#E50914] font-black text-2xl sm:text-3xl tracking-tighter uppercase font-display select-none">
-                CINEVERSE
-              </span>
+              <img
+                src="/logo.png"
+                alt="CineVerse"
+                className="h-8 sm:h-12 md:h-16 w-auto object-contain transition-transform duration-300"
+              />
             </a>
 
             {/* Nav links */}
